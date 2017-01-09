@@ -8,6 +8,9 @@ Here is how the data looks before Ripley K analysis:
 Ripley K gives a weight to each point based on the local density of points. Based on these weight noise can be removed from the data. here is the data after Ripley K analysis:
 ![After Ripley K](https://github.com/toofanix/Ripley_k/blob/master/After_ripley_k.png)
 
-The remaining data is then searched for clusters using the cluster_selection.m script. Here are examples of some of the clusters detected
+The remaining data is then searched for clusters using the cluster_selection.m script. Here are examples of some of the clusters detected.
+![cluster1](https://github.com/toofanix/Ripley_k/blob/master/cluster_1.png)
+![cluster2](https://github.com/toofanix/Ripley_k/blob/master/cluster_2.png)
+![cluster3](https://github.com/toofanix/Ripley_k/blob/master/cluster_3.png)
 
 
