@@ -13,4 +13,6 @@ The remaining data is then searched for clusters using the cluster_selection.m s
 ![cluster2](https://github.com/toofanix/Ripley_k/blob/master/cluster_2.png)
 ![cluster3](https://github.com/toofanix/Ripley_k/blob/master/cluster_3.png)
 
+Cluster 1 and 2 appear to be good candidates for further analysis. However, cluster 3 still has some stray points. The selection criteria of mean Ripley K at 0.3 pixel, can be adjusted to improve on the cluster classification.
+
 
